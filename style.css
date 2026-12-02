@@ -1,0 +1,23 @@
+body{
+    overflow-x: hidden;
+}
+.carousel-item img{
+    width: 100%;
+    height: 80vh;
+}
+
+.h1 {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  /* font-weight: */
+  font-style: normal;
+}
+.card {
+    background-color: rgb(43, 41, 41);
+}
+.card-text {
+    color: white;
+}
+.card-title {
+    color: white;
+}
